@@ -4,8 +4,9 @@ export default function ProjectCard({ project, onOpen }) {
   return (
     <div className="project-card card" onClick={() => onOpen(project)} role="button" tabIndex={0}
       onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpen(project); } }}>
-      <div className="project-card-preview">
+      <div className={`project-card-preview ${project.gallery?.length ? 'has-gallery' : ''}`}>
         {project.image ? <img src={project.image} alt={`${project.name} project preview`} loading="lazy" /> : <div className="project-card-preview-glyph">{project.name.slice(0, 2).toUpperCase()}</div>}
+        {project.gallery?.slice(0, 1).map((src) => <img key={src} src={src} alt={`${project.name} additional preview`} loading="lazy" />)}
       </div>
       <div className="project-card-body">
         <div className="project-card-cats">
