@@ -1,5 +1,6 @@
 export const projects = [
   {
+    image: '/images/projects/edumind-ai.jpg',
     id: 'edumind-ai',
     name: 'EduMind AI',
     category: ['Full Stack', 'AI Education'],
@@ -91,6 +92,7 @@ export const projects = [
     sourceStatus: 'No public repository',
   },
   {
+    image: '/images/projects/noor-al-islam.jpg',
     id: 'noor-al-islam',
     name: 'Noor Al-Islam',
     category: ['Mobile Application', 'Android'],
@@ -154,7 +156,7 @@ export const projects = [
   },
 
   {
-    id: 'portify-ai', name: 'Portify AI', category: ['Full Stack', 'AI SaaS'],
+    id: 'portify-ai', name: 'Portify AI', image: '/images/projects/portify-ai-home.jpg', gallery: ['/images/projects/portify-ai-dashboard.jpg'], category: ['Full Stack', 'AI SaaS'],
     filterTags: ['Web Applications', 'Frontend', 'Backend', 'AI', 'React'],
     description: 'An AI-powered CV-to-portfolio platform that turns PDF and DOCX resumes into polished personal portfolio websites.',
     overview: 'A full-stack AI product for parsing CV documents, extracting professional information, generating portfolio content, and presenting it through responsive templates.',
@@ -181,6 +183,7 @@ export const projects = [
   },
 
   {
+    image: '/images/projects/propertypro.jpg',
     id: 'propertypro',
     name: 'PropertyPro',
     category: ['Full Stack', 'SaaS', 'Real Estate Management'],
@@ -200,6 +203,7 @@ export const projects = [
     sourceStatus: null,
   },
   {
+    image: '/images/projects/clinicpro.jpg',
     id: 'clinicpro',
     name: 'ClinicPro',
     category: ['Full Stack', 'SaaS', 'Clinic Management'],

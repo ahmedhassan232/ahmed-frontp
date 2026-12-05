@@ -5,7 +5,7 @@ export default function ProjectCard({ project, onOpen }) {
     <div className="project-card card" onClick={() => onOpen(project)} role="button" tabIndex={0}
       onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpen(project); } }}>
       <div className="project-card-preview">
-        <div className="project-card-preview-glyph">{project.name.slice(0, 2).toUpperCase()}</div>
+        {project.image ? <img src={project.image} alt={`${project.name} project preview`} loading="lazy" /> : <div className="project-card-preview-glyph">{project.name.slice(0, 2).toUpperCase()}</div>}
       </div>
       <div className="project-card-body">
         <div className="project-card-cats">
