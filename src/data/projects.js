@@ -92,7 +92,7 @@ export const projects = [
     sourceStatus: 'No public repository',
   },
   {
-    image: '/images/projects/noor-al-islam.jpg',
+    image: '/images/projects/portify-ai-dashboard.jpg',
     id: 'noor-al-islam',
     name: 'Noor Al-Islam',
     category: ['Mobile Application', 'Android'],
@@ -156,7 +156,7 @@ export const projects = [
   },
 
   {
-    id: 'portify-ai', name: 'Portify AI', image: '/images/projects/portify-ai-home.jpg', gallery: ['/images/projects/portify-ai-dashboard.jpg'], category: ['Full Stack', 'AI SaaS'],
+    id: 'portify-ai', name: 'Portify AI', image: '/images/projects/portify-ai-home.jpg', gallery: ['/images/projects/noor-al-islam.jpg'], category: ['Full Stack', 'AI SaaS'],
     filterTags: ['Web Applications', 'Frontend', 'Backend', 'AI', 'React'],
     description: 'An AI-powered CV-to-portfolio platform that turns PDF and DOCX resumes into polished personal portfolio websites.',
     overview: 'A full-stack AI product for parsing CV documents, extracting professional information, generating portfolio content, and presenting it through responsive templates.',
