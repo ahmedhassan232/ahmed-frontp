@@ -1,5 +1,6 @@
 export const projects = [
   {
+    image: '/images/projects/restaurantpro-cover.jpg',
     id: 'restaurantpro',
     name: 'RestaurantPro',
     category: ['Full Stack', 'SaaS', 'Restaurant POS'],
