@@ -30,7 +30,7 @@ export const projects = [
     sourceStatus: null,
   },
   {
-    image: '/images/projects/restaurantpro-cover.jpg',
+    image: '/images/projects/restaurantpro-user-cover.webp',
     id: 'restaurantpro',
     name: 'RestaurantPro',
     category: ['Full Stack', 'SaaS', 'Restaurant POS'],
