@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08172f"/><stop offset="1" stop-color="#142d52"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36d6bd"/><stop offset="1" stop-color="#3989ff"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020817" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1020" cy="75" r="260" fill="#2e78d4" opacity=".12"/><circle cx="130" cy="650" r="300" fill="#23c8ac" opacity=".08"/>
+<g font-family="Inter,Arial,sans-serif">
+  <text x="72" y="92" fill="#8ea9ca" font-size="19" letter-spacing="5">PERSONAL FINANCE PLATFORM</text>
+  <text x="72" y="164" fill="#ffffff" font-size="64" font-weight="700">FinTrack</text>
+  <text x="74" y="207" fill="#b6c9e1" font-size="22">Your money. Clearly organized.</text>
+  <g filter="url(#shadow)">
+    <rect x="72" y="258" width="1056" height="350" rx="24" fill="#f7faff"/>
+    <rect x="72" y="258" width="220" height="350" rx="24" fill="#102746"/>
+    <rect x="268" y="258" width="24" height="350" fill="#102746"/>
+  </g>
+  <g fill="#d9e7f7"><rect x="100" y="290" width="34" height="34" rx="10" fill="url(#accent)"/><text x="147" y="314" font-size="21" font-weight="700" fill="#fff">FinTrack</text>
+  <rect x="100" y="358" width="160" height="38" rx="10" fill="#24456d"/><text x="118" y="383" font-size="15" fill="#fff">◈  Dashboard</text>
+  <text x="118" y="435" font-size="15">▤  Accounts</text><text x="118" y="478" font-size="15">⇄  Transactions</text><text x="118" y="521" font-size="15">▦  Budgets</text><text x="118" y="564" font-size="15">◎  Goals</text></g>
+  <text x="326" y="306" fill="#18304e" font-size="23" font-weight="700">Financial overview</text>
+  <text x="326" y="333" fill="#7a8da5" font-size="13">Track your financial health at a glance</text>
+  <g>
+    <rect x="326" y="356" width="235" height="92" rx="14" fill="#fff" stroke="#e3eaf3"/><text x="346" y="384" fill="#7b8ca2" font-size="13">TOTAL BALANCE</text><text x="346" y="420" fill="#18304e" font-size="27" font-weight="700">$24,680.50</text>
+    <rect x="578" y="356" width="235" height="92" rx="14" fill="#fff" stroke="#e3eaf3"/><text x="598" y="384" fill="#7b8ca2" font-size="13">MONTHLY INCOME</text><text x="598" y="420" fill="#159b81" font-size="27" font-weight="700">$5,240.00</text>
+    <rect x="830" y="356" width="268" height="92" rx="14" fill="#fff" stroke="#e3eaf3"/><text x="850" y="384" fill="#7b8ca2" font-size="13">MONTHLY EXPENSES</text><text x="850" y="420" fill="#e26b73" font-size="27" font-weight="700">$2,180.75</text>
+  </g>
+  <rect x="326" y="468" width="490" height="112" rx="14" fill="#fff" stroke="#e3eaf3"/>
+  <text x="346" y="495" fill="#18304e" font-size="15" font-weight="700">Income vs. expenses</text>
+  <path d="M350 550 C400 535 430 548 475 520 S550 535 590 510 S670 526 710 500 S760 505 790 485" fill="none" stroke="#27bca7" stroke-width="5" stroke-linecap="round"/>
+  <path d="M350 562 C410 555 445 563 490 550 S560 558 600 542 S690 555 730 535 S765 542 790 530" fill="none" stroke="#4389ee" stroke-width="4" stroke-linecap="round"/>
+  <rect x="834" y="468" width="264" height="112" rx="14" fill="#fff" stroke="#e3eaf3"/>
+  <text x="854" y="495" fill="#18304e" font-size="15" font-weight="700">Budget progress</text>
+  <circle cx="900" cy="537" r="25" fill="none" stroke="#e8eef5" stroke-width="8"/><circle cx="900" cy="537" r="25" fill="none" stroke="#29bda8" stroke-width="8" stroke-dasharray="118 157" transform="rotate(-90 900 537)"/>
+  <text x="940" y="535" fill="#18304e" font-size="20" font-weight="700">75%</text><text x="940" y="555" fill="#8292a7" font-size="12">of monthly budget</text>
+  <text x="72" y="644" fill="#7895b8" font-size="13" letter-spacing="2">BILINGUAL • RESPONSIVE • FINANCIAL INSIGHTS</text>
+</g></svg>
