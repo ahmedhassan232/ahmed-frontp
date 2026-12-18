@@ -92,6 +92,7 @@ export const projects = [
     sourceStatus: 'Private repository',
   },
   {
+    image: '/images/projects/reas-cover.svg',
     id: 'reas',
     name: 'REAS — Real Estate Analytics System',
     category: ['Full Stack', 'Analytics Dashboard'],
@@ -122,6 +123,7 @@ export const projects = [
     sourceStatus: null,
   },
   {
+    image: '/images/projects/smartreview-ai-cover.svg',
     id: 'smartreview-ai',
     name: 'SmartReviewAI',
     category: ['Academic Project', 'Machine Learning'],
@@ -184,6 +186,7 @@ export const projects = [
     sourceStatus: null,
   },
   {
+    image: '/images/projects/personal-portfolio-cover.svg',
     id: 'personal-portfolio',
     name: 'Personal Portfolio Website',
     category: ['Web Application', 'Portfolio'],
@@ -229,7 +232,7 @@ export const projects = [
     liveUrl: 'https://portify-bliu6w3e7-ahmedhassan232s-projects.vercel.app', sourceUrl: 'https://github.com/ahmedhassan232/portify-ai', sourceStatus: null,
   },
   {
-    id: 'stockflow', name: 'StockFlow', category: ['Full Stack', 'SaaS', 'Inventory Management'],
+    id: 'stockflow', image: '/images/projects/stockflow-cover.svg', name: 'StockFlow', category: ['Full Stack', 'SaaS', 'Inventory Management'],
     filterTags: ['Web Applications', 'Backend', 'Dashboards', 'React', 'Python'],
     description: 'A SaaS platform for inventory, warehouse, and sales operations with multi-company support and Arabic/English experience.',
     overview: 'A business operations platform focused on managing inventory, warehouses, and sales workflows in a centralized workspace.',
