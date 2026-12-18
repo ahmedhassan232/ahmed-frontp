@@ -1,5 +1,6 @@
 export const projects = [
   {
+    image: '/images/projects/fintrack-cover.svg',
     id: 'fintrack',
     name: 'FinTrack',
     category: ['Full Stack', 'SaaS', 'Personal Finance'],
